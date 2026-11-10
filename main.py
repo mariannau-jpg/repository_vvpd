@@ -27,8 +27,8 @@ def automatic_input(size):
     return array_automatic_input
 
 
-size = get_size()
 print('Вас приветствует программа для работы с двумерными массивами!')
+size = get_size()
 command = int(input('''Для создания массива выберите режим:
 1. Вручную
 2. Автоматически

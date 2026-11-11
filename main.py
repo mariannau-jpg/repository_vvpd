@@ -3,7 +3,12 @@ from random import randint
 
 
 def get_size():
-    lines, columns = input('Введите размеры массива: ').split()
+    while True:
+        try:
+            lines, columns = map(int, input('Введите размеры массива: ').split())
+            break
+        except ValueError:
+            print('Размеры массива должны быть целыми числами!')
     print(f'Введён размер массива {lines} на {columns}')
     return int(lines), int(columns)
 
